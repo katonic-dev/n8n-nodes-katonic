@@ -1,4 +1,4 @@
-# @katonic/n8n-nodes-katonic
+# n8n-nodes-katonic
 
 This is an n8n community node. It lets you use [Katonic](https://www.katonic.ai) agents and models in your n8n workflows.
 
@@ -16,7 +16,7 @@ Katonic is an enterprise AI agent platform that each customer runs at its own ad
 
 ## Installation
 
-Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation. The package name is `@katonic/n8n-nodes-katonic`.
+Follow the [installation guide](https://docs.n8n.io/integrations/community-nodes/installation/) in the n8n community nodes documentation. The package name is `n8n-nodes-katonic`.
 
 ## Operations
 

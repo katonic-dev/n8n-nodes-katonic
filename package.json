@@ -1,5 +1,5 @@
 {
-	"name": "@katonic/n8n-nodes-katonic",
+	"name": "n8n-nodes-katonic",
 	"version": "0.1.0",
 	"description": "n8n community node for Katonic AI: send messages to Katonic agents, list models and create chat completions on your own Katonic platform",
 	"license": "MIT",

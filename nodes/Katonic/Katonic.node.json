@@ -1,5 +1,5 @@
 {
-	"node": "@katonic/n8n-nodes-katonic.katonic",
+	"node": "n8n-nodes-katonic.katonic",
 	"nodeVersion": "1.0",
 	"codexVersion": "1.0",
 	"categories": ["Development", "Productivity"],
