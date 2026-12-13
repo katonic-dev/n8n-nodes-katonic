@@ -1,5 +1,6 @@
 import type { INodeProperties } from 'n8n-workflow';
 import {
+	applyTimeout,
 	buildCompletionMessages,
 	checkKatonicResponse,
 	shapeChatCompletion,
@@ -35,7 +36,7 @@ export const chatCompletionDescription: INodeProperties[] = [
 						ignoreHttpStatusErrors: true,
 					},
 					send: {
-						preSend: [buildCompletionMessages],
+						preSend: [buildCompletionMessages, applyTimeout],
 					},
 					output: {
 						postReceive: [checkKatonicResponse, shapeChatCompletion],
@@ -201,9 +202,6 @@ export const chatCompletionDescription: INodeProperties[] = [
 				default: 120,
 				typeOptions: { minValue: 1, maxValue: 3600 },
 				description: 'How long to wait for the model to answer',
-				routing: {
-					request: { timeout: '={{ $value * 1000 }}' as unknown as number },
-				},
 			},
 		],
 	},

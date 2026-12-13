@@ -1,5 +1,5 @@
 import type { INodeProperties } from 'n8n-workflow';
-import { checkKatonicResponse, shapeAgentReply } from '../../shared/transport';
+import { applyTimeout, checkKatonicResponse, shapeAgentReply } from '../../shared/transport';
 
 const showOnlyForAgent = {
 	resource: ['agent'],
@@ -29,6 +29,9 @@ export const agentDescription: INodeProperties[] = [
 						method: 'POST',
 						url: '/public/v1/chat',
 						ignoreHttpStatusErrors: true,
+					},
+					send: {
+						preSend: [applyTimeout],
 					},
 					output: {
 						postReceive: [checkKatonicResponse, shapeAgentReply],
@@ -98,8 +101,5 @@ export const agentDescription: INodeProperties[] = [
 		typeOptions: { minValue: 1, maxValue: 3600 },
 		description: 'How long to wait for the agent to answer',
 		displayOptions: { show: showOnlyForSendMessage },
-		routing: {
-			request: { timeout: '={{ $value * 1000 }}' as unknown as number },
-		},
 	},
 ];

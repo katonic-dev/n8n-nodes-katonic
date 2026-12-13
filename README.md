@@ -55,7 +55,7 @@ The credential test calls `GET /public/v1/models` with the key. A green test mea
 
 ## Compatibility
 
-Built with `@n8n/node-cli` 1.5 and tested on n8n 2.x. It needs n8n 2.46.1 or later.
+Built with `@n8n/node-cli` 1.5.5 and tested on n8n 2.50.9. It needs n8n 2.46.1 or later.
 
 ## Usage
 
@@ -80,7 +80,7 @@ Built with `@n8n/node-cli` 1.5 and tested on n8n 2.x. It needs n8n 2.46.1 or lat
 | `Katonic refused the call (403)` | The key lacks the Chat scope, or its owner may not use this agent   |
 | `Katonic refused the call (404)` | The agent ID is wrong, or the agent is not published                |
 | `Katonic refused the call (429)` | A usage budget on Katonic has been reached                          |
-| A timeout                        | The agent took longer than **Timeout**; raise it or check the agent |
+| `The connection was aborted`     | The agent took longer than **Timeout**; raise it or check the agent |
 | A connection message             | n8n has no network path to the Katonic address                      |
 
 ### Example workflow

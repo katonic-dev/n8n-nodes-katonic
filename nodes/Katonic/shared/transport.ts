@@ -152,3 +152,21 @@ export async function buildCompletionMessages(
 	requestOptions.body = body;
 	return requestOptions;
 }
+
+/**
+ * Applies the operation's own 'Timeout (Seconds)' parameter. Runs as preSend
+ * because n8n sets the request timeout from its generic Request Options
+ * setting (default 300 s) after parameter routing is merged.
+ */
+export async function applyTimeout(
+	this: IExecuteSingleFunctions,
+	requestOptions: IHttpRequestOptions,
+): Promise<IHttpRequestOptions> {
+	const operation = this.getNodeParameter('operation', '') as string;
+	const seconds =
+		operation === 'sendMessage'
+			? (this.getNodeParameter('timeout', 120) as number)
+			: (this.getNodeParameter('options.timeout', 0) as number);
+	if (seconds && seconds > 0) requestOptions.timeout = seconds * 1000;
+	return requestOptions;
+}
