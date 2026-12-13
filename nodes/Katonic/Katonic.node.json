@@ -1,0 +1,18 @@
+{
+	"node": "@katonic/n8n-nodes-katonic.katonic",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Productivity"],
+	"resources": {
+		"credentialDocumentation": [
+			{
+				"url": "https://github.com/katonicai/n8n-nodes-katonic?tab=readme-ov-file#credentials"
+			}
+		],
+		"primaryDocumentation": [
+			{
+				"url": "https://github.com/katonicai/n8n-nodes-katonic?tab=readme-ov-file"
+			}
+		]
+	}
+}
