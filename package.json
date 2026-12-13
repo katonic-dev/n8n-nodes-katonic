@@ -3,7 +3,7 @@
 	"version": "0.1.0",
 	"description": "n8n community node for Katonic AI: send messages to Katonic agents, list models and create chat completions on your own Katonic platform",
 	"license": "MIT",
-	"homepage": "https://github.com/katonicai/n8n-nodes-katonic#readme",
+	"homepage": "https://github.com/katonic-dev/n8n-nodes-katonic#readme",
 	"keywords": [
 		"n8n-community-node-package",
 		"n8n",
@@ -13,11 +13,11 @@
 	],
 	"author": {
 		"name": "Katonic AI",
-		"email": "77261406+premnaraindas@users.noreply.github.com"
+		"email": "hello@katonic.ai"
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/katonicai/n8n-nodes-katonic.git"
+		"url": "git+https://github.com/katonic-dev/n8n-nodes-katonic.git"
 	},
 	"scripts": {
 		"build": "n8n-node build",
@@ -52,7 +52,7 @@
 		"n8n-workflow": "*"
 	},
 	"bugs": {
-		"url": "https://github.com/katonicai/n8n-nodes-katonic/issues"
+		"url": "https://github.com/katonic-dev/n8n-nodes-katonic/issues"
 	},
 	"publishConfig": {
 		"access": "public"

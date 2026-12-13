@@ -17,7 +17,7 @@ export class KatonicApi implements ICredentialType {
 	};
 
 	documentationUrl =
-		'https://github.com/katonicai/n8n-nodes-katonic?tab=readme-ov-file#credentials';
+		'https://github.com/katonic-dev/n8n-nodes-katonic?tab=readme-ov-file#credentials';
 
 	properties: INodeProperties[] = [
 		{
